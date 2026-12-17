@@ -1,75 +1,95 @@
 <!-- Typing animation header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Gonzalo+Blanch;Game+Programmer+%26+CS+Student;Passionate+about+game+tooling" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Gonzalo+Blanch;Game+Tools+Developer;Computer+Engineering+Student;Building+tools+that+save+devs+time" />
 </p>
 
-<!-- About me -->
 <p align="center">
-  <strong>Computer Science student and game programmer — passionate about building tools and systems that push interactive experiences forward.</strong>
+  <strong>Computer Engineering student in Madrid with 6+ years coding in C++ and C#.<br/>
+  I build game tools and systems — and I'm expanding into backend with Java & Spring.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/stars/Goblanch/lists/portfolio">
+    <img src="https://img.shields.io/badge/📂_View_my_Portfolio-58A6FF?style=for-the-badge" />
+  </a>
+  <a href="https://www.linkedin.com/in/gonzaloblanch/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## About Me
+## 🧭 At a glance
 
-I'm a proactive and driven developer with a genuine passion for problem-solving. I thrive in collaborative environments, bringing both technical skills and leadership to the teams I work with. My background spans game development tools, engine systems, and software engineering, and I particularly enjoy tackling complex architectural challenges that require creative thinking.
-
-Beyond software and video games, I'm a dedicated music lover — I play bass guitar and enjoy attending live concerts whenever I can.
-
-- **Currently studying**: Computer Science (Ingeniería Informática) in Madrid
-- **Currently working on**: Developing open source assets for Unity under the name [Mirador Works](https://github.com/Goblanch)
-- **Background**: Técnico Experto en Desarrollo de Videojuegos · Programming since 2019
-- **Contact**: Reach me on [LinkedIn](https://www.linkedin.com/in/gonzaloblanch/)
+| | |
+|---|---|
+| 🎓 **Studying** | Computer Engineering · Universidad de Nebrija (Madrid) |
+| 🛠️ **Building** | Open-source Unity tools under [Mirador Works](https://github.com/Goblanch) |
+| 🌱 **Learning** | Java, Spring Boot, Docker & PostgreSQL by building [Ringo Agenda](https://github.com/Goblanch/ringo-agenda), an LLM-powered Telegram assistant | <!-- CHANGED -->
+| 💼 **Experience** | Co-founded indie studio *Typing Monke* (Polo Digital Málaga incubator) · Taught C# & Unity |
+| 📜 **Background** | Higher Technical Degree in Game Development (EVAD) · Full Stack bootcamp (4Geeks Academy) |
 
 ---
 
-## Some of my projects
+## 🚀 Featured projects
 
-- [Forgekit](https://github.com/Goblanch/forgekit) - CLI Unity Asset Auditor.
-- [Settings Wizard](https://github.com/Goblanch/mw-settings-wizard) - Game settings system for Unity
+| Project | What it does | Stack |
+|---|---|---|
+| [**Ringo Agenda**](https://github.com/Goblanch/ringo-agenda) | Telegram bot that manages my schedule through an LLM *(WIP)* | Java · Spring Boot · PostgreSQL · Docker | <!-- CHANGED -->
+| [**Forgekit**](https://github.com/Goblanch/forgekit) | CLI that audits Unity project assets, published on NuGet as a dotnet tool | C# · .NET |
+| [**Settings Wizard**](https://github.com/Goblanch/mw-settings-wizard) | Plug-and-play game settings system for Unity | C# · Unity |
 
-## Languages
+<p align="center">
+  <a href="https://github.com/stars/Goblanch/lists/portfolio"><b>→ See all my portfolio projects</b></a>
+</p>
+
+---
+
+## 🧰 Tech stack
+
+**Proficient**
 
 <p align="left">
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white">
   <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white">
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
   <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white">
+  <img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white">
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
+  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
-## Frameworks & Libraries
+**Familiar**
 
 <p align="left">
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
+  <img src="https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white">
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white">
   <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white">
-  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white">
-  <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens">
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/-PERFORCE%20HELIX-00AEEF?style=for-the-badge&logo=Perforce&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white">
 </p>
 
-## Tools
+**Currently learning**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white">
-  <img src="https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white">
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/-PERFORCE%20HELIX-00AEEF?style=for-the-badge&logo=Perforce&logoColor=white">
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white">
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/CLion-000000.svg?style=for-the-badge&logo=clion&logoColor=white">
-  <img src="https://img.shields.io/badge/Rider-000000.svg?style=for-the-badge&logo=rider&logoColor=white">
+  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white">
+  <img src="https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
 </p>
+
+<sub>🛠️ IDEs: Rider · Visual Studio · CLion · IntelliJ IDEA · VS Code</sub>
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
-<table align="center">
-  <tr border="none">
-    <td align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Goblanch&theme=dark&hide_border=true" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Goblanch&theme=dark&hide_border=true" />
+</p>
+
+<p align="center"><sub>Off the keyboard: bass guitar 🎸 and live concerts.</sub></p>
