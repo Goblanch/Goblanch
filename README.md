@@ -1,6 +1,10 @@
 <!-- Typing animation header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Gonzalo+Blanch;Game+Tools+Developer;Computer+Engineering+Student;Building+tools+that+save+devs+time" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=1800&pause=600&color=FCE300&center=true&vCenter=true&width=850&height=60&lines=Hi%2C+I'm+Gonzalo+Blanch;Computer+Engineering+Student;Focused+on+Game+Systems+%26+Backend+Development" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=1800&pause=600&color=E4002B&center=true&vCenter=true&width=850&height=60&lines=Hi%2C+I'm+Gonzalo+Blanch;Computer+Engineering+Student;Focused+on+Game+Systems+%26+Backend+Development" />
+    <img alt="Hi, I'm Gonzalo Blanch — Computer Engineering Student" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=1800&pause=600&color=E4002B&center=true&vCenter=true&width=850&height=60&lines=Hi%2C+I'm+Gonzalo+Blanch;Computer+Engineering+Student;Focused+on+Game+Systems+%26+Backend+Development" />
+  </picture>
 </p>
 
 <p align="center">
